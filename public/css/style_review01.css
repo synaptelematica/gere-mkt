@@ -1,0 +1,779 @@
+/* ******************************************************** Geral */
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.grecaptcha-badge {
+  visibility: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: rgb(255, 255, 255);
+  margin: 0;
+  padding: 0;
+}
+
+h3,
+h4,
+p {
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 300;
+}
+
+h1 {
+  padding: 0;
+  margin: 1rem 0 1rem 0;
+  font-family: Prompt, Verdana, Geneva, sans-serif;
+  font-weight: 800;
+  font-size: 2rem;
+}
+
+h2 {
+  padding: 0;
+  margin: 1rem 0 1rem 0;
+  font-family: Prompt, Verdana, Geneva, sans-serif;
+  font-weight: 400;
+  font-size: 1.3rem;
+  text-transform: uppercase;
+}
+
+.div-content {
+  padding: 0;
+  margin: 0;
+}
+
+@media only screen and (max-width: 600px) {
+  h1 {
+    font-size: 1.4rem;
+  }
+
+  h2 {
+    font-size: 1.1rem;
+  }
+}
+
+/* ******************************************** begin Header */
+.header-container {
+  height: 4rem;
+  z-index: 1000;
+}
+/* ******************************************** end Header */
+
+/* ******************************************** begin Nav */
+.div-nav-mobile-container {
+  background-color: rgb(22, 33, 44);
+  width: 100%;
+  height: 3.5rem;
+  display: flex;
+  position: fixed;
+  z-index: 1000;
+}
+
+.div-nav-brand-mobile {
+  background: linear-gradient(45deg, #20202a, #48525c);
+  width: 40%;
+  color: rgb(220, 220, 220);
+  display: flex;
+}
+
+.div-nav-brand-mobile img {
+  margin-left: 0.5rem;
+  margin-top: 0.75rem;
+  width: 2rem;
+  height: 2rem;
+}
+
+.div-nav-brand-mobile h1,
+#sidebar h1 {
+  margin-left: 0.5rem;
+  padding-top: 1rem;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 200;
+  font-size: 1.5rem;
+  color: rgb(220, 220, 220);
+}
+
+.div-nav-links-mobile {
+  background: linear-gradient(45deg, #48525c, #20202a);
+  width: 80%;
+  display: flex;
+  text-decoration: none;
+  justify-content: right;
+  display: flex;
+}
+
+.icons-links {
+  margin: 0.5rem;
+  margin-right: 0.5rem;
+  padding-top: 0.5rem;
+}
+
+.icons-links a {
+  color: rgb(220, 220, 220);
+  font-size: 1.8rem;
+}
+
+.hamburger {
+  margin: 0.5rem;
+  margin-left: 1.5rem;
+  margin-right: 1rem;
+  width: 2.2rem;
+  height: 2.5rem;
+}
+
+.hamburger span {
+  padding-right: 0.5rem;
+  margin-top: 0.5rem;
+  display: block;
+  height: 0.05rem;
+  width: 100%;
+  background: black;
+  border-radius: 4px;
+}
+
+.hamburger span:nth-child(1) {
+  top: 0px;
+  transform-origin: left center;
+  background-color: rgb(220, 220, 220);
+}
+
+.hamburger span:nth-child(2) {
+  top: 10px;
+  transform-origin: left center;
+  background-color: rgb(220, 220, 220);
+}
+
+.hamburger span:nth-child(3) {
+  top: 20px;
+  transform-origin: left center;
+  background-color: rgb(220, 220, 220);
+}
+
+#sidebar {
+  background: linear-gradient(45deg, #20202a, #48525c);
+  width: 60%;
+  padding: 10px;
+}
+
+#sidebar ul li {
+  padding-top: 20px;
+}
+
+#sidebar ul li a {
+  border-bottom: 5px solid transparent;
+}
+
+#sidebar ul li a:hover {
+  border-bottom: 5px solid orange;
+}
+
+amp-nested-menu h1,
+ul {
+  margin: 10px;
+}
+
+.nested-submenu-close {
+  font-weight: 400;
+  font-size: 2rem;
+  color: rgb(220, 220, 220);
+}
+
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.div-nav-container {
+  background-color: rgb(22, 33, 44);
+  width: 100%;
+  height: 3.5rem;
+  display: none;
+  position: fixed;
+}
+
+.div-nav-brand {
+  background: linear-gradient(45deg, #20202a, #48525c);
+  width: 20%;
+  color: rgb(220, 220, 220);
+  display: flex;
+}
+
+.div-nav-brand img {
+  margin-left: 1rem;
+  margin-top: 0.75rem;
+  width: 2rem;
+  height: 2rem;
+}
+
+.div-nav-brand h1 {
+  margin-left: 1rem;
+  padding-top: 1rem;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 200;
+  font-size: 1.5rem;
+  color: rgb(220, 220, 220);
+}
+
+.div-nav-links {
+  background: linear-gradient(45deg, #48525c, #20202a);
+  width: 80%;
+  display: flex;
+  text-decoration: none;
+  justify-content: right;
+}
+
+amp-mega-menu nav {
+  background: transparent;
+}
+
+amp-mega-menu .nav-bar-submenu {
+  background: linear-gradient(45deg, #20202a, #48525c);
+  padding: 0.5rem;
+}
+
+amp-mega-menu .nav-bar-submenu ul li {
+  display: block;
+}
+
+.nav-bar ul li {
+  list-style-type: none;
+  display: inline-block;
+  padding-right: 20px;
+  padding-top: 20px;
+}
+
+.nav-bar ul li a,
+.nav-item a,
+span {
+  text-decoration: none;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 200;
+  font-size: 1rem;
+  color: rgb(220, 220, 220);
+  border-bottom: 5px solid transparent;
+}
+
+.nav-bar ul li a:hover,
+span:hover {
+  border-bottom: 5px solid orange;
+}
+
+@media only screen and (min-width: 600px) {
+  .div-nav-container {
+    display: flex;
+  }
+
+  .div-nav-mobile-container {
+    display: none;
+  }
+}
+/* ******************************************** end Nav */
+
+/* ******************************************** begin Main */
+.main-container {
+  margin: 0.1rem;
+  padding: 0;
+  display: flex;
+  min-height: 100%;
+}
+
+.content-container {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  text-align: center;
+}
+
+.aside-container {
+  width: 0%;
+}
+
+@media only screen and (max-width: 600px) {
+  .main-container {
+    display: block;
+  }
+
+  .content-container {
+    width: 100%;
+  }
+
+  .aside-container {
+    width: 100%;
+  }
+}
+/* ******************************************** end Main */
+
+/* ******************************************** begin sec-intro*/
+.sec-intro {
+  padding: 0;
+  margin: 0;
+  width: 70%;
+}
+
+.sec-intro-head {
+  padding: 0;
+  margin: 1rem 0 1rem 0;
+  font-family: Prompt, Verdana, Geneva, sans-serif;
+  font-weight: 800;
+  font-size: 1.8rem;
+  text-align: center;
+}
+
+.sec-intro-subhead {
+  padding: 0;
+  margin: 1rem 0 1rem 0;
+  font-family: Prompt, Verdana, Geneva, sans-serif;
+  font-weight: 400;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.sec-intro-autor {
+  padding: 0;
+  margin: 1rem 0 2.5rem 0;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 200;
+  font-size: 0.8rem;
+  text-align: right;
+  font-style: oblique;
+}
+
+.sec-intro-article-txt {
+  padding: 0;
+  margin: 1rem 0 1rem 0;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 400;
+  font-size: 1.1rem;
+  text-align: justify;
+}
+
+@media only screen and (max-width: 600px) {
+  .sec-intro {
+    width: 100%;
+    padding: 0.1rem;
+  }
+}
+/* ******************************************** end sec-intro*/
+
+/* ******************************************** begin sec-items*/
+.sec-items {
+  padding: 0;
+  margin: 0;
+  width: 70%;
+}
+
+@media only screen and (max-width: 600px) {
+  .sec-items {
+    width: 100%;
+  }
+}
+
+/* ************************************************************** begin card-item */
+.card-item-body-content-img {
+  padding: 0rem;
+  margin: 0rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card-item-body-content-img-i {
+  padding: 0rem;
+  margin: 0rem;
+  width: 80%;
+}
+
+.card-item-header-position {
+  padding: 0;
+  margin: 1rem 0 1rem 0;
+  margin-left: 60%;
+  font-family: Prompt, Verdana, Geneva, sans-serif;
+  font-weight: 800;
+  font-size: 2rem;
+  border: thick ridge rgb(87, 87, 87);
+  border-radius: 30px;
+}
+
+.card-item-header-h1 {
+  padding: 0;
+  margin: 1rem 0 1rem 0;
+  font-family: Prompt, Verdana, Geneva, sans-serif;
+  font-weight: 800;
+  font-size: 1.2rem;
+}
+
+.card-item-body-content-txt {
+  padding: 0.5rem;
+  margin: 0rem;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 400;
+  font-size: 0.9rem;
+  text-align: justify;
+}
+
+.card-item-body-btn {
+  text-align: right;
+}
+
+.card-item-body-btn .btn {
+  background: rgb(255, 136, 0);
+  color: rgb(255, 255, 255);
+  width: 100%;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+@media only screen and (max-width: 600px) {
+  .card-item-body-btn .btn {
+    width: 100%;
+  }
+
+  .card-item-header-position {
+    margin-left: 0;
+    font-weight: 800;
+    font-size: 1rem;
+    border: thick ridge rgb(87, 87, 87);
+    border-radius: 15px;
+  }
+}
+/* ************************************************************** end card-item */
+/* ******************************************** end sec-items*/
+
+/* ******************************************** begin sec-items-article*/
+.sec-items-article {
+  padding: 0;
+  margin: 0;
+  width: 70%;
+}
+
+.sec-items-article-text {
+  padding: 0;
+  margin: 1rem 0 1rem 0;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 500;
+  font-size: 1.1rem;
+  text-align: justify;
+}
+
+@media only screen and (max-width: 600px) {
+  .sec-items-article {
+    width: 100%;
+    padding: 1rem;
+  }
+}
+/* ******************************************** end sec-items-article*/
+
+/* ******************************************** begin sec-items-deteails*/
+.sec-items-details {
+  padding: 0;
+  margin: 0;
+  width: 70%;
+}
+
+@media only screen and (max-width: 600px) {
+  .sec-items-details {
+    width: 100%;
+  }
+}
+
+/* ************************************************************** begin card-item-detail */
+.card-item-details-header-h1 {
+  padding: 0;
+  margin: 1rem 0 1rem 0;
+  font-family: Prompt, Verdana, Geneva, sans-serif;
+  font-weight: 800;
+  font-size: 1.4rem;
+}
+
+.card-item-details-header-position {
+  padding: 0;
+  margin: 1rem 0 1rem 0;
+  margin-left: 60%;
+  font-family: Prompt, Verdana, Geneva, sans-serif;
+  font-weight: 800;
+  font-size: 2rem;
+  border: thick ridge rgb(87, 87, 87);
+  border-radius: 30px;
+}
+
+.card-item-detail-body-content {
+  text-align: justify;
+  padding: 0rem;
+  margin: 0rem;
+}
+
+.card-item-detail-body-content-img {
+  padding: 0rem;
+  margin: 0rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-item-detail-body-content-img-i {
+  padding: 0rem;
+  margin: 0rem;
+  width: 70%;
+}
+
+.card-item-detail-body-content-txt {
+  padding: 0.5rem;
+  margin: 0rem;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 400;
+  font-size: 0.8rem;
+  text-align: justify;
+}
+
+.card-item-detail-body-content-txt h2 {
+  padding: 0;
+  margin: 1rem 0 1rem 0;
+  font-family: Prompt, Verdana, Geneva, sans-serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+
+.card-item-detail-body-content-txt h3 {
+  padding: 0;
+  margin: 1rem 0 1rem 0;
+  font-family: Prompt, Verdana, Geneva, sans-serif;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.card-item-detail-body-btn {
+  text-align: right;
+}
+
+.card-item-detail-body-btn .btn {
+  background: rgb(255, 136, 0);
+  color: rgb(255, 255, 255);
+  width: 20%;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 500;
+  font-size: 1rem;
+}
+
+@media only screen and (max-width: 600px) {
+  .card-item-detail-body-btn .btn {
+    width: 100%;
+  }
+
+  .card-item-details-header-position {
+    margin-left: 0;
+    font-weight: 800;
+    font-size: 1rem;
+    border: thick ridge rgb(87, 87, 87);
+    border-radius: 15px;
+  }
+}
+/* ************************************************************** end card-item-detail */
+/* ******************************************** end sec-items-details*/
+
+/* ******************************************** begin sec-faq*/
+.sec-faq {
+  padding: 0;
+  margin: 0;
+  width: 70%;
+}
+
+.sec-faq-article {
+  padding: 0;
+  margin: 0;
+}
+
+.sec-faq-article-text {
+  padding: 0;
+  margin: 1rem 0 1rem 0;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 500;
+  font-size: 1.1rem;
+  text-align: justify;
+}
+
+.sec-faq h2 {
+  margin-bottom: 1rem;
+}
+
+.sec-faq ul {
+  padding: 0 0 0 .3rem;
+}
+
+.sec-faq ul p {
+  padding: 0;
+  margin: 0 0 .1rem 0;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 700;
+  font-size: .7rem;
+}
+
+.sec-faq ul li {
+  padding: 0;
+  margin: 0 0 .1rem 0;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 400;
+  font-size: .7rem;
+}
+
+.faq-item {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.faq-item input {
+  display: none;
+}
+
+.faq-question {
+  display: block;
+  cursor: pointer;
+  font-weight: bold;
+  position: relative;
+}
+
+.faq-question::after {
+  content: "+";
+  position: absolute;
+  right: .5rem;
+  font-size: 1.5rem;
+  color: rgb(255, 123, 0);
+}
+
+.faq-item input:checked + .faq-question::after {
+  content: "–";
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+
+
+.faq-item input:checked ~ .faq-answer {
+  max-height: 2000px;
+}
+
+
+.faq-answer p {
+  padding: .1rem 0 1rem 0;
+  margin: 0;
+}
+
+@media only screen and (max-width: 600px) {
+  .sec-faq {
+    width: 100%;
+    padding: 1rem;
+  }
+}
+
+/* ******************************************** end sec-faq*/
+
+/* ******************************************** begin sec-conclusion*/
+.sec-conclusion {
+  padding: 0;
+  margin: 0;
+  width: 70%;
+}
+
+.sec-conclusion-article {
+  padding: 0;
+  margin: 0;
+}
+
+.sec-conclusion-article-text {
+  padding: 0;
+  margin: 1rem 0 1rem 0;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 500;
+  font-size: 1.1rem;
+  text-align: justify;
+}
+
+.sec-conclusion-article-text h1 {
+  padding: 0;
+  margin: 1rem 0 1rem 0;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 600;
+  font-size: 1.4rem;
+  text-align: center;
+  text-transform: uppercase;
+}
+.sec-conclusion-article-text h2 {
+  padding: 0;
+  margin: 2rem 0 0.2rem 0;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 600;
+  font-size: 1.3rem;
+  text-align: justify;
+  text-transform: uppercase;
+}
+
+.sec-conclusion-article-text h3 {
+  padding: 0;
+  margin: 1rem 0 1rem 0;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-align: justify;
+  text-transform: uppercase;
+}
+
+.sec-conclusion-article-text ul li {
+  font-weight: 300 !important;
+}
+
+.sec-conclusion-aboutus {
+  padding: 0;
+  margin: 0;
+}
+
+.sec-conclusion-aboutus-text {
+  padding: 0;
+  margin: 1rem 0 1rem 0;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+  font-weight: 300;
+  font-size: 0.9rem;
+  text-align: justify;
+}
+
+@media only screen and (max-width: 600px) {
+  .sec-conclusion {
+    width: 100%;
+    padding: 1rem;
+  }
+}
+/* ******************************************** end sec-conclusion*/
+
+/* ********************************************************************************* Footer */
+.footer-container {
+  background: linear-gradient(45deg, #48525c, #20202a);
+  z-index: 15;
+  padding: 2rem;
+  line-height: 1.6rem;
+  font-weight: 400;
+  color: rgb(200, 200, 200);
+  font-size: 1rem;
+  font-family: "Roboto", Verdana, Geneva, sans-serif;
+}
+
+.footer-container a {
+  text-decoration: none;
+  color: rgb(100, 100, 100);
+}
+
+.footer-copyright {
+  padding: 0;
+  margin: 0;
+  width: 80%;
+  text-align: center;
+}
+/* ******************************************************** Google reCaptcha Ocultado  */

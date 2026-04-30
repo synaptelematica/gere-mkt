@@ -1,0 +1,40 @@
+RewriteEngine On
+Options -Indexes
+## Options All -Indexes // Option All not allowed here -> no dominio gere.grupoflservicos
+
+<IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+</IfModule>
+
+## ROUTER WWW Redirect.
+#RewriteCond %{HTTP_HOST} !^www\. [NC]
+#RewriteRule ^ https://www.%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+## sitemap Redirect
+RewriteRule ^sitemap\.xml/?$ sitemap.php
+
+## ROUTER HTTPS Redirect
+########## Alterado para ser localhost
+##########  RewriteCond %{HTTPS} off [OR]
+##########  RewriteCond %{HTTP_HOST} ^www\.nool\.com\.br [NC]
+##########  RewriteRule ^(.*)$ https://localhost/nool-frontend/$1 [L,R=301]
+
+#RewriteCond %{HTTP:X-Forwarded-Proto} !https
+#RewriteCond %{HTTPS} off
+#RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# ROUTER URL Rewrite
+RewriteCond %{SCRIPT_FILENAME} !-f
+RewriteCond %{SCRIPT_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?route=/$1 [L,QSA]
+
+#<IfModule mod_rewrite.c>
+#  RewriteEngine On
+#  RewriteRule ^sitemap\.xml/?$ sitemap.php
+#  RewriteCond %{HTTPS} off [OR]
+#  RewriteCond %{HTTP_HOST} ^www\.nool\.com\.br [NC]
+#  RewriteRule ^(.*)$ https://localhost/nool-frontend/$1 [L,R=301]
+#  RewriteCond %{REQUEST_FILENAME} !-f
+#  RewriteCond %{REQUEST_FILENAME} !-d
+#  RewriteRule . /index.html [L]
+#</IfModule>

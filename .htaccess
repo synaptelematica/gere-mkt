@@ -1,0 +1,24 @@
+RewriteEngine On
+Options -Indexes
+
+<IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+</IfModule>
+
+## sitemap Redirect
+RewriteRule ^sitemap\.xml/?$ sitemap.php
+
+## ROUTER HTTPS Redirect 
+####################################################################### 3 proximas linhas foram comentadas para funcionar em localhost
+ ### RewriteCond %{HTTPS} off [OR]
+ ### RewriteCond %{HTTP_HOST} ^www\.geremkt\.synap\.com\.br [NC]
+ ### RewriteRule ^(.*)$ https://geremkt.synap.com.br/$1 [L,R=301]
+  
+# ROUTER URL Rewrite
+RewriteCond %{SCRIPT_FILENAME} !-f
+RewriteCond %{SCRIPT_FILENAME} !-d
+RewriteRule ^(.*)$ index.php?route=/$1 [L,QSA]
+
+#<IfModule mod_rewrite.c>
+#  RewriteRule ^sitemap\.xml/?$ sitemap.php
+#</IfModule>
