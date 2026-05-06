@@ -3056,6 +3056,13 @@ textarea:focus {
   }
 }
 
+.contact_help-block {
+  color: rgb(255, 0, 0);
+  font-family: Roboto, Verdana, Geneva, sans-serif;
+  font-weight: 300;
+  font-size: 0.7rem;
+}
+
 /* ******************************************************** loglist*/
 .log-content {
   background-color: #fff;

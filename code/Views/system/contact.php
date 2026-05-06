@@ -23,7 +23,7 @@
         <input type="email" class="form-control" name="email" value="" placeholder="E-mail">
       </div>
       <div id="message-group" class="mb-3">
-        <textarea class="form-control" name="message" placeholder="Mensagem..."></textarea>
+        <textarea rows="5" class="form-control" name="message" placeholder="Mensagem..."></textarea>
       </div>
 
       <input type="hidden" name="recaptcha_response" id="recaptchaResponse">

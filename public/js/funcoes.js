@@ -40,7 +40,7 @@ $(function () {
 
   /**
    * *************************************************************************
-   * Processamento do form através do Ajax
+   * Processamento do form de contato através do Ajax
    * *************************************************************************
    */
   $("#contactForm").submit(function (event) {
@@ -49,7 +49,7 @@ $(function () {
     $(".contact_form-loading").show();
 
     $(".form-group").removeClass("has-error");
-    $(".help-block").remove();
+    $(".contact_help-block").remove();
 
     grecaptcha.ready(function () {
       var recaptchakey = $('input[name="input-recaptchakey"]').val();
@@ -86,7 +86,7 @@ $(function () {
                 if (data.inputerrors.name) {
                   $("#name-group").addClass("has-error");
                   $("#name-group").append(
-                    '<div class="help-block">' +
+                    '<div class="contact_help-block">' +
                       data.inputerrors.name +
                       "</div>"
                   );
@@ -95,7 +95,7 @@ $(function () {
                 if (data.inputerrors.whatsapp) {
                   $("#whatsapp-group").addClass("has-error");
                   $("#whatsapp-group").append(
-                    '<div class="help-block">' +
+                    '<div class="contact_help-block">' +
                       data.inputerrors.whatsapp +
                       "</div>"
                   );
@@ -104,7 +104,7 @@ $(function () {
                 if (data.inputerrors.email) {
                   $("#email-group").addClass("has-error");
                   $("#email-group").append(
-                    '<div class="help-block">' +
+                    '<div class="contact_help-block">' +
                       data.inputerrors.email +
                       "</div>"
                   );
